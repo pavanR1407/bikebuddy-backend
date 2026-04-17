@@ -1,0 +1,12 @@
+com\bikebuddy\repository\RideRequestRepository.class
+com\bikebuddy\controller\AuthController.class
+com\bikebuddy\controller\RiderController.class
+com\bikebuddy\controller\ProfileController.class
+com\bikebuddy\BikeBuddyApplication.class
+com\bikebuddy\entity\Rider.class
+com\bikebuddy\repository\RiderRepository.class
+com\bikebuddy\service\OtpService.class
+com\bikebuddy\controller\RideController.class
+com\bikebuddy\repository\UserRepository.class
+com\bikebuddy\entity\User.class
+com\bikebuddy\entity\RideRequest.class
